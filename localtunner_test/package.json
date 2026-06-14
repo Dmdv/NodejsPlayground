@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "localtunnel": "^1.9.0",
+    "localtunnel": "^2.0.2",
     "string-format": "^2.0.0"
   }
 }
